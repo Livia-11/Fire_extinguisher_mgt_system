@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\kirez\\\\OneDrive\\\\Documents\\\\microserviced_fe\" -Recurse -Force)",
+      "Bash(Select-Object -Property FullName, PSIsContainer)",
+      "Bash(ConvertTo-Json)",
+      "Bash(Write-Output)",
+      "PowerShell(Invoke-RestMethod -Uri \"http://localhost:3000/api/auth/register\" -Method POST -ContentType \"application/json\" -Body '{\"email\":\"admin@admin.com\",\"password\":\"admin123\",\"full_name\":\"Admin\"}')",
+      "Bash(curl *)",
+      "PowerShell(Test-NetConnection *)",
+      "PowerShell($r = Invoke-WebRequest -Uri \"http://localhost:3000/api/auth/register\" -Method POST -ContentType \"application/json\" -Body '{\"email\":\"admin@admin.com\",\"password\":\"admin123\",\"full_name\":\"Admin\"}' -UseBasicParsing -TimeoutSec 10; $r.StatusCode; $r.Content)"
+    ]
+  }
+}
